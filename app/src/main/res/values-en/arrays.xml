@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="coffee_titles">
+        <item>Cafe Regatta</item>
+        <item>Johan &amp; Nyström</item>
+        <item>Good Life Coffee</item>
+        <item>Kaffa Roastery</item>
+        <item>Andante</item>
+    </string-array>
+
+    <string-array name="coffee_descriptions">
+        <item>Historic seaside café famous for cinnamon buns</item>
+        <item>Specialty coffee in Scandinavian style, cozy interior</item>
+        <item>Best coffee in Kallio district, own roasting</item>
+        <item>Popular coffee roastery with view on railway tracks</item>
+        <item>Italian style, great desserts and breakfasts</item>
+    </string-array>
+
+    <string-array name="parks_titles">
+        <item>Esplanadi Park</item>
+        <item>Kaivopuisto</item>
+        <item>Sibelius Park</item>
+        <item>Linnanmäki</item>
+        <item>Keskuspuisto</item>
+    </string-array>
+
+    <string-array name="parks_descriptions">
+        <item>Central park in the heart of the city, perfect for walking</item>
+        <item>Large park by the bay, popular for picnics in summer</item>
+        <item>Famous for the monument to composer Sibelius, beautiful nature</item>
+        <item>Amusement park with rides for the whole family</item>
+        <item>Sports park with bike paths and places for outdoor activities</item>
+    </string-array>
+
+    <string-array name="restaurants_titles">
+        <item>Kappeli</item>
+        <item>Savotta</item>
+        <item>Ravintola Nokka</item>
+        <item>Sea Horse</item>
+        <item>Kuu</item>
+    </string-array>
+
+    <string-array name="restaurants_descriptions">
+        <item>Historic restaurant on Esplanadi with beautiful view</item>
+        <item>Traditional Finnish cuisine in the city center</item>
+        <item>Modern Finnish cuisine from local ingredients</item>
+        <item>Classic restaurant famous for herring and steaks</item>
+        <item>Cozy restaurant with home-style Finnish food in Töölö district</item>
+    </string-array>
+
+    <string-array name="malls_titles">
+        <item>Forum</item>
+        <item>Kamppi</item>
+        <item>Iso Omena</item>
+        <item>Itis</item>
+        <item>Redi</item>
+    </string-array>
+
+    <string-array name="malls_descriptions">
+        <item>Large shopping center in the heart of Helsinki</item>
+        <item>Modern shopping center with many shops and food court</item>
+        <item>Largest shopping center in Espoo, easily accessible by metro</item>
+        <item>Large shopping center in East Helsinki</item>
+        <item>New shopping center in Kalasatama with cinema and restaurants</item>
+    </string-array>
+
+    <string-array name="kids_titles">
+        <item>Linnanmäki</item>
+        <item>Korkeasaari Zoo</item>
+        <item>Merentalo Marine Center</item>
+        <item>Heureka Science Center</item>
+        <item>Children\'s Theatre</item>
+    </string-array>
+
+    <string-array name="kids_descriptions">
+        <item>Amusement park for children of all ages</item>
+        <item>Finland\'s oldest zoo on an island</item>
+        <item>Interactive museum about the sea for children</item>
+        <item>Interactive science museum in Vantaa</item>
+        <item>Performances and shows for the little ones</item>
+    </string-array>
+
+    <string-array name="attractions_titles">
+        <item>Senate Square</item>
+        <item>Uspenski Cathedral</item>
+        <item>Suomenlinna Fortress</item>
+        <item>Oodi Library</item>
+        <item>Kiasma Museum</item>
+    </string-array>
+
+    <string-array name="attractions_descriptions">
+        <item>Main square with cathedral</item>
+        <item>Orthodox cathedral on a cliff</item>
+        <item>UNESCO World Heritage sea fortress, ferry from Market Square</item>
+        <item>Modern library with unusual architecture</item>
+        <item>Main museum of contemporary art</item>
+    </string-array>
+</resources>
