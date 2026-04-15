@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="coffee_titles">
+        <item>Cafe Regatta</item>
+        <item>Johan &amp; Nyström</item>
+        <item>Good Life Coffee</item>
+        <item>Kaffa Roastery</item>
+        <item>Andante</item>
+    </string-array>
+
+    <string-array name="coffee_descriptions">
+        <item>Историческая кофейня на берегу моря, знаменитая коричными булочками</item>
+        <item>Спешелти кофе в скандинавском стиле, уютный интерьер</item>
+        <item>Лучший кофе в районе Kallio, обжарка собственного производства</item>
+        <item>Популярная обжарка кофе с видом на железнодорожные пути</item>
+        <item>Итальянский стиль, отличные десерты и завтраки</item>
+    </string-array>
+
+    <string-array name="parks_titles">
+        <item>Эспланади</item>
+        <item>Каивупуйсто</item>
+        <item>Сибелиус-парк</item>
+        <item>Линнанмяки</item>
+        <item>Кескуспуйсто</item>
+    </string-array>
+
+    <string-array name="parks_descriptions">
+        <item>Центральный парк в самом сердце Хельсинки, идеален для прогулок</item>
+        <item>Большой парк у залива, популярное место для пикников летом</item>
+        <item>Знаменит памятником композитору Сибелиусу, красивая природа</item>
+        <item>Парк развлечений с аттракционами для всей семьи</item>
+        <item>Спортивный парк с велодорожками и местами для активного отдыха</item>
+    </string-array>
+
+    <string-array name="restaurants_titles">
+        <item>Kappeli</item>
+        <item>Savotta</item>
+        <item>Ravintola Nokka</item>
+        <item>Sea Horse</item>
+        <item>Kuu</item>
+    </string-array>
+
+    <string-array name="restaurants_descriptions">
+        <item>Исторический ресторан на Эспланади с красивым видом</item>
+        <item>Традиционная финская кухня в центре города</item>
+        <item>Современная финская кухня из местных продуктов</item>
+        <item>Классический ресторан, знаменитый сельдью и стейками</item>
+        <item>Уютный ресторан с домашней финской едой в районе Тёёлё</item>
+    </string-array>
+
+    <string-array name="malls_titles">
+        <item>Forum</item>
+        <item>Kamppi</item>
+        <item>Iso Omena</item>
+        <item>Itis</item>
+        <item>Redi</item>
+    </string-array>
+
+    <string-array name="malls_descriptions">
+        <item>Большой торговый центр в центре Хельсинки</item>
+        <item>Современный ТЦ с множеством магазинов и фудкортом</item>
+        <item>Крупнейший ТЦ в Эспоо, легко доступен на метро</item>
+        <item>Крупный торговый центр в восточном Хельсинки</item>
+        <item>Новый ТЦ в районе Каласатама с кинотеатром и ресторанами</item>
+    </string-array>
+
+    <string-array name="kids_titles">
+        <item>Линнанмяки</item>
+        <item>Зоопарк Коркеасаари</item>
+        <item>Морской центр Мерентало</item>
+        <item>Научный центр Heureka</item>
+        <item>Детский театр</item>
+    </string-array>
+
+    <string-array name="kids_descriptions">
+        <item>Парк развлечений для детей любого возраста</item>
+        <item>Старейший зоопарк Финляндии на острове</item>
+        <item>Интерактивный музей о море для детей</item>
+        <item>Интерактивный музей науки в Вантаа</item>
+        <item>Спектакли и представления для самых маленьких</item>
+    </string-array>
+
+    <string-array name="attractions_titles">
+        <item>Сенатская площадь</item>
+        <item>Успенский собор</item>
+        <item>Крепость Суоменлинна</item>
+        <item>Одеакиви</item>
+        <item>Музей современного искусства Киасма</item>
+    </string-array>
+
+    <string-array name="attractions_descriptions">
+        <item>Главная площадь с собором</item>
+        <item>Православный собор на скале</item>
+        <item>Морская крепость под защитой ЮНЕСКО, паром от Рыночной площади</item>
+        <item>Современная библиотека с необычной архитектурой</item>
+        <item>Главный музей современного искусства</item>
+    </string-array>
+</resources>

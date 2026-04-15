@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Primary colors -->
+    <color name="purple_500">#FF2457C5</color>
+    <color name="purple_700">#FF173A82</color>
+    <color name="purple_200">#FF7FA8FF</color>
+
+    <!-- Secondary colors - Teal -->
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- Neutral colors -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="light_gray">#FFF5F5F5</color>
+    <color name="medium_gray">#FFE0E0E0</color>
+    <color name="dark_gray">#FF616161</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surface_alt">#FFF2F6FC</color>
+    <color name="text_secondary">#FF5E6B7A</color>
+    <color name="hero_overlay">#6624314A</color>
+
+    <!-- Error color -->
+    <color name="red">#FFCF6679</color>
+
+    <!-- Category card colors -->
+    <color name="card_coffee">#FF6B4F3C</color>
+    <color name="card_park">#FF2F7D4A</color>
+    <color name="card_restaurant">#FFC75A1B</color>
+    <color name="card_mall">#FF2457C5</color>
+    <color name="card_kids">#FFE49B18</color>
 </resources>
